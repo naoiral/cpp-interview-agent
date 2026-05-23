@@ -1,0 +1,21 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+build/
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment (以防万一)
+.env
+.env.local
+
+# Claude Code
+.claude/
